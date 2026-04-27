@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajalakshmi Hospital & Research Center</title>
+    <meta name="description" content="Welcome to Rajalakshmi Hospital & Research Center. Your trusted partner in health and wellness.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-graphic" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                <svg width="65" height="75" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg" class="brand-icon">
+                    <!-- Right figure -->
+                    <path d="M60 40 C75 40, 80 50, 75 75 L55 85 C55 60, 50 50, 60 40 Z" fill="#65B6C4" />
+                    <circle cx="70" cy="25" r="8" fill="#65B6C4" />
+
+                    <!-- Left figure -->
+                    <path d="M35 30 C15 30, 10 55, 30 95 L45 80 C35 55, 45 40, 35 30 Z" fill="#00839A" />
+                    <circle cx="25" cy="18" r="9" fill="#00839A" />
+                    
+                    <!-- Center small figure -->
+                    <path d="M45 60 C35 60, 35 70, 40 95 L52 90 C50 70, 55 60, 45 60 Z" fill="#0A5064" />
+                    <circle cx="45" cy="50" r="6" fill="#0A5064" />
+
+                    <!-- Red Cross -->
+                    <path d="M 33 2 h 8 v 8 h 8 v 8 h -8 v 8 h -8 v -8 h -8 v -8 h 8 v -8 z" fill="#D3202E" transform="scale(0.8) translate(-5, 0)"/>
+                    <path d="M 24 10 Q 32 12, 38 4" stroke="white" stroke-width="2" fill="none" transform="scale(0.8) translate(-5, 0)"/>
+
+                    <!-- Red Swoosh -->
+                    <path d="M 22 80 C 45 105, 85 85, 95 65 C 85 75, 55 95, 22 72 Z" fill="#D3202E" />
+                </svg>
+                <div style="color: #D3202E; font-size: 0.8rem; font-weight: 600; margin-top: -2px; font-family: 'Inter', sans-serif;">we care</div>
+            </div>
+            <div class="logo-text">
+                <h1 class="brand-name">RAJALAKSHMI</h1>
+                <div class="brand-sub">Hospital</div>
+            </div>
+        </div>
+        <button class="menu-btn" aria-label="Menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 6H20M4 12H20M4 18H20" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="appointment-card glassmorphism">
+                    <h2>Book an Appointment</h2>
+                    <form class="appointment-form" aria-label="Book an Appointment Form">
+                        <div class="form-group">
+                            <label for="name">Patient Name *</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="+1 234 567 8900">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="john@example.com">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="date">Select Date *</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="department">Department</label>
+                                <select id="department">
+                                    <option value="">Choose...</option>
+                                    <option value="dental">Dental Care</option>
+                                    <option value="derma">Dermatology</option>
+                                    <option value="planet">Planetology</option>
+                                    <option value="diag">Diagnostics</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-radio-group">
+                            <label class="radio-label"><input type="radio" name="gender" value="male"> Male</label>
+                            <label class="radio-label"><input type="radio" name="gender" value="female"> Female</label>
+                            <label class="radio-label"><input type="radio" name="gender" value="child"> Child</label>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Welcome Section -->
+        <section class="welcome padded-section">
+            <div class="container text-center">
+                <h2 class="section-title">Welcome to<br><span>Rajalakshmi Hospital & Research Center</span></h2>
+                <div class="divider"></div>
+                <p class="section-desc">Our primary goal focuses on the wellness and complete health of every patient. We are committed to providing the highest quality of healthcare with state-of-the-art facilities, expert doctors, and a compassionate approach towards healing. Trust us to be your partners in health, because at Rajalakshmi, your well-being is our top priority.</p>
+            </div>
+        </section>
+
+        <!-- Specialities Section -->
+        <section class="specialities bg-light padded-section">
+            <div class="container text-center">
+                <h2 class="section-title">Specialities</h2>
+                <div class="divider"></div>
+                <p class="section-desc">We offer a wide array of specialized medical services to cater to your specific healthcare needs with accuracy and care.</p>
+                
+                <div class="speciality-grid">
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 6 5 11c0 5 4 11 7 11s7-6 7-11c0-5-3-9-7-9z"/><path d="M12 2v20"/><path d="M5 11h14"/></svg>
+                        </div>
+                        <h3>Dental Care</h3>
+                        <p>Complete dental solutions for a healthier smile.</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                        </div>
+                        <h3>Dermatology</h3>
+                        <p>Skin, hair, and nail care by expert dermatologists.</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <h3>Planetology</h3>
+                        <p>Advanced planetology treatments and holistic wellness.</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 2v4M14 2v4M4 13h16M4 17h16M12 10v10M3 8h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/></svg>
+                        </div>
+                        <h3>Diagnostics</h3>
+                        <p>Accurate and quick diagnosis using modern technology.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Departments -->
+        <section class="departments padded-section">
+            <div class="container text-center">
+                <h2 class="section-title">Departments</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Our hospital comprises diverse departments to offer comprehensive healthcare services.</p>
+
+                <div class="dept-grid">
+                    <div class="dept-card">
+                        <div class="dept-img bg-img-1"></div>
+                        <div class="dept-content">
+                            <h3>Diagnostic Center</h3>
+                            <p>Our clinical diagnostic center uses modern technology for reliable diagnosis.</p>
+                            <a href="#" class="btn-link">Read More &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="dept-card">
+                        <div class="dept-img bg-img-2"></div>
+                        <div class="dept-content">
+                            <h3>Pharmacy</h3>
+                            <p>A completely stocked pharmacy providing 24/7 service.</p>
+                            <a href="#" class="btn-link">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Healthy Weekend -->
+        <section class="weekend-checkup">
+            <div class="weekend-content">
+                <div class="icon-wrap">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h2>HEALTHY WEEKEND<br>CHECK UP</h2>
+                <p>The best time to have a healthy start for your weekend.</p>
+                <button class="btn-primary">Book Now</button>
+            </div>
+        </section>
+
+        <!-- Gallery & Clients -->
+        <section class="gallery-clients padded-section">
+            <div class="container text-center">
+                <h2 class="section-title">Gallery</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Quick look into our facilities and expert staff at work.</p>
+                <div class="gallery-images">
+                    <!-- placeholders for gallery -->
+                    <div class="gallery-item loading-shimmer"></div>
+                    <div class="gallery-item loading-shimmer"></div>
+                    <div class="gallery-item loading-shimmer"></div>
+                </div>
+
+                <div class="spacing-large"></div>
+
+                <h2 class="section-title">Our Clients</h2>
+                <div class="divider"></div>
+                <div class="clients-grid">
+                    <div class="client-logo">Logo 1</div>
+                    <div class="client-logo">Logo 2</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="contact-banner">
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>+91 8848010112 / +91 9495887210</span>
+                </div>
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span>info@rajalakshmihospital.com / hr@rajalakshmihospital.com</span>
+                </div>
+            </div>
+            <div class="footer-grid container">
+                <div class="footer-col about-col">
+                    <h3>About Us</h3>
+                    <p>Rajalakshmi Hospital & Research Center strives for quality healthcare for all patients. Combining technological excellence with care.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+                <div class="footer-col links-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Doctors</a></li>
+                        <li><a href="#">Departments</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col links-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Dental Care</a></li>
+                        <li><a href="#">Dermatology</a></li>
+                        <li><a href="#">Diagnostics</a></li>
+                        <li><a href="#">Pharmacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col address-col">
+                    <h3>Address</h3>
+                    <p>123 Medical Avenue<br>Health City, Region 45000<br>Country</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rajalakshmi Hospital & Research Center. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
